@@ -1,0 +1,85 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zadaniemauigaleria.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            x:Name="dih"
+            Spacing="25"
+            BackgroundColor="#00796b">
+
+            <Label
+                TextColor="white"
+                Text="Galeria"
+                FontSize="Large"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" 
+                HorizontalTextAlignment="Start"
+                BackgroundColor="#004c40"
+                WidthRequest="1600"
+                />
+            
+                <Image Source="kotjeden.png" 
+                   x:Name="zdjecie"
+                   Aspect="Fill"/>
+
+
+            <HorizontalStackLayout>
+                <Button
+                Clicked="tyl"
+                CornerRadius="0"
+                BackgroundColor="#004c40"
+                Text="PREV" 
+                SemanticProperties.Hint=""
+                
+                />
+                
+                <Button
+                Clicked="prz"
+                CornerRadius="0"
+                BackgroundColor="#004c40"
+                Text="NEXT" 
+                SemanticProperties.Hint=""
+                    
+                />
+            </HorizontalStackLayout>
+            
+            <HorizontalStackLayout>
+              <Label
+             Text="Które zdjęcie wyświetlić : "
+             TextColor="Black"
+             Style="{StaticResource SubHeadline}"
+             SemanticProperties.HeadingLevel="Level2"
+             SemanticProperties.Description="" />
+            
+            <Editor
+                HorizontalOptions="End"
+                TextChanged="wek"
+             />
+            </HorizontalStackLayout>
+
+
+
+            <HorizontalStackLayout>
+                <Label
+             Text="Niebieskie tło ?"
+             TextColor="Black"
+             Style="{StaticResource SubHeadline}"
+             SemanticProperties.HeadingLevel="Level2"
+             SemanticProperties.Description="" />
+
+                <Switch
+                Toggled="zmiana" />
+            </HorizontalStackLayout>
+            <Label
+                Text="AUTOR: Filip Dobromilski"
+                TextColor="Black"
+                Style="{StaticResource SubHeadline}"
+                BackgroundColor="#004c40"
+                WidthRequest="1600"
+             
+               />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
